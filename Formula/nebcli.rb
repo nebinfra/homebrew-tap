@@ -4,20 +4,20 @@
 class Nebcli < Formula
   desc "nebcli command-line tool"
   homepage "https://github.com/nebinfra/nebcli-dist"
-  version "6.56.2"
+  version "6.57.0"
   license "Apache-2.0"
 
   on_macos do
-    url "https://github.com/nebinfra/nebcli-dist/releases/download/v6.56.2/nebcli_6.56.2_darwin_all.tar.gz"
-    sha256 "71f9411aa67286e09521728817d7d91de93a5986ca44e4b63cf621f01e418717"
+    url "https://github.com/nebinfra/nebcli-dist/releases/download/v6.57.0/nebcli_6.57.0_darwin_all.tar.gz"
+    sha256 "315d270060732f8f6081da96b907653f13f585f7644d1e3600781f08207d8239"
   end
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/nebinfra/nebcli-dist/releases/download/v6.56.2/nebcli_6.56.2_linux_arm64.tar.gz"
-      sha256 "a063ea228f51fc91525fec5567b6b7949e28768d3c672ab6ab0e079b5459b5d5"
+      url "https://github.com/nebinfra/nebcli-dist/releases/download/v6.57.0/nebcli_6.57.0_linux_arm64.tar.gz"
+      sha256 "e9bbc502714dfc4fe09bab38dd4a700039ccc6b6bb4a8b30b10c3865ff7ef9a4"
     else
-      url "https://github.com/nebinfra/nebcli-dist/releases/download/v6.56.2/nebcli_6.56.2_linux_amd64.tar.gz"
-      sha256 "e214e97cfea25053364e94e5f305426c90b1063e88c13b12ad877ec87d227057"
+      url "https://github.com/nebinfra/nebcli-dist/releases/download/v6.57.0/nebcli_6.57.0_linux_amd64.tar.gz"
+      sha256 "2ba3bfce3730a1a4561e114eefe0e2d49912a9044a4795587eef8e52ff10a8ef"
     end
   end
 
