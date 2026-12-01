@@ -4,20 +4,20 @@
 class Nebguard < Formula
   desc "nebguard command-line tool"
   homepage "https://github.com/nebinfra/nebguard-dist"
-  version "5.47.8"
+  version "5.47.9"
   license "Apache-2.0"
 
   on_macos do
-    url "https://github.com/nebinfra/nebguard-dist/releases/download/v5.47.8/nebguard_5.47.8_darwin_all.tar.gz"
-    sha256 "894776dd3ff92b444b2a7003b9fce496483324cd9e32c78e13f62d18f8961b71"
+    url "https://github.com/nebinfra/nebguard-dist/releases/download/v5.47.9/nebguard_5.47.9_darwin_all.tar.gz"
+    sha256 "ae867c37595697f27712d71c322d6cb942519d25b4f8894e192b8ffe3b21d6b4"
   end
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/nebinfra/nebguard-dist/releases/download/v5.47.8/nebguard_5.47.8_linux_arm64.tar.gz"
-      sha256 "679f02bf0b2bcd4092cf70c61e847e5b030389c565c95b1e6e23260dad9c325d"
+      url "https://github.com/nebinfra/nebguard-dist/releases/download/v5.47.9/nebguard_5.47.9_linux_arm64.tar.gz"
+      sha256 "f7894b6faca4ea9c6fd0768102d61387258178b3bb2d285867de3fc3740a4ec5"
     else
-      url "https://github.com/nebinfra/nebguard-dist/releases/download/v5.47.8/nebguard_5.47.8_linux_amd64.tar.gz"
-      sha256 "306804c0a496aa74b726919024f65074d16b288fc58f9615d36e46d4f39b4e5d"
+      url "https://github.com/nebinfra/nebguard-dist/releases/download/v5.47.9/nebguard_5.47.9_linux_amd64.tar.gz"
+      sha256 "b8eb5baa9f145a6a4697f388ed401ea0b4e0e0bf42f8ed7134b380d4833667b5"
     end
   end
 
